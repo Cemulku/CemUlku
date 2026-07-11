@@ -1,50 +1,33 @@
-# Hi, I'm Cem Ülkü 👋
+# Hi, I'm Cem
 
-Founder of **CYvisionAI**, helping businesses become the companies AI recommends.
+I'm the founder of **CYvisionAI**, where I'm building strategies and tools that help businesses become more visible across AI-powered search platforms.
 
-I specialize in AI Visibility, Business Intelligence, and Process Optimization, helping organizations improve how they are discovered across AI-powered search platforms while making better business decisions through data.
+My background is in business analysis, business intelligence, and process optimization. Before starting CYvisionAI, I led data-driven improvement initiatives in manufacturing, focusing on solving operational challenges, improving processes, and turning complex data into practical business decisions.
 
-## 🚀 Current Focus
+Today, my work is focused on helping businesses adapt to how people discover information through AI. I believe the companies that become visible, credible, and understandable to AI will have a significant advantage in the years ahead.
 
+## What I'm Working On
+
+- Building CYvisionAI
 - AI Visibility & Generative Engine Optimization (GEO)
 - Business Intelligence & Analytics
-- Technical SEO & Structured Data
-- Power BI, SQL & Process Optimization
-- AI Strategy for Business Growth
+- Structured Data & Technical SEO
+- Process Improvement & Automation
 
-## 🌐 CYvisionAI
-
-CYvisionAI helps businesses improve their visibility across AI-powered search platforms through strategy, structured data, technical optimization, and business intelligence.
-
-**Website:** https://cyvisionai.com
-
-## 🛠 Tech Stack
+## Technologies
 
 - Power BI
 - SQL
+- Python
 - TypeScript
 - Next.js
 - React
-- Python
 - Git & GitHub
 
-## 🤝 Connect
+## Connect
 
-- LinkedIn: https://www.linkedin.com/in/cem-ulku/
-- Website: https://cyvisionai.com
-- Email: info@cyvisionai.com## Hi there 👋
+🌐 https://cyvisionai.com
 
-<!--
-**Cemulku/CemUlku** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 https://www.linkedin.com/in/cem-ulku/
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📧 info@cyvisionai.com
